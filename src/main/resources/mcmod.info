@@ -1,0 +1,15 @@
+[
+{
+  "modid": "forgivingvoid",
+  "name": "Forgiving Void",
+  "description": "Makes the void hate you a little less (and vice-versa). Fall into the void and come back down from the sky without taking fall damage. 1.8.9 port.",
+  "version": "1.8.9-1.0.0",
+  "mcversion": "1.8.9",
+  "url": "https://www.curseforge.com/minecraft/mc-mods/forgiving-void",
+  "updateUrl": "",
+  "authorList": ["BlayTheNinth", "1.8.9 port"],
+  "credits": "BlayTheNinth (original MIT-licensed Forgiving Void)",
+  "logoFile": "",
+  "screenshots": []
+}
+]
